@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>SPA – Entrega III</title>
+
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/navigation.css">
+  <link rel="stylesheet" href="assets/css/utilities.css">
+</head>
+
+<body>
+
+  <nav class="navbar">
+    <div class="container nav-container">
+      <h1>Meu Projeto SPA</h1>
+
+      <ul id="menu">
+        <li><a href="#/" onclick="navigate('/')">Início</a></li>
+        <li><a href="#/sobre" onclick="navigate('/sobre')">Sobre</a></li>
+        <li><a href="#/contato" onclick="navigate('/contato')">Contato</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main id="app" class="container mt-3">
+    <!-- Conteúdo dinâmico aqui -->
+  </main>
+
+  <script src="assets/js/router.js"></script>
+  <script src="assets/js/templates.js"></script>
+  <script src="assets/js/validate.js"></script>
+  <script src="assets/js/app.js"></script>
+
+</body>
+</html>
